@@ -23,7 +23,7 @@ The downloader verifies each asset's SHA-256 before extracting it. `dataset/SHA2
 |---|---:|---:|
 | Paper G2P, nine LLM labels, 108 languages | 28 × 21,600 | 604,800 |
 | Paper IPA-QA, six LLMs, 60 languages | 12 × 6,000 | 72,000 |
-| CharsiuG2P specialist baseline, R200 subset | 1 | 21,579 of 21,600 targets |
+| CharsiuG2P specialist baseline, R200 subset | 1 | 21,600 targets |
 
 The LLM paper experiments comprise **676,800 scored item-condition records**. The release also includes preliminary experiments, supplementary explorations and historical versions. Use the manifest to select conditions and `relationships.csv` to identify overlapping versions.
 
