@@ -1,32 +1,39 @@
 # Reproduction
 
-## Portable checks and basic summaries
+## Download, verify and summarize
 
-Requirements: Python 3.10 or newer, standard library only for the two release utilities. Model serving infrastructure is not required to inspect scores.
+Run the following commands from the repository root with Python 3.10+ (standard library only):
 
 ```bash
 python3 scripts/download.py --output downloads
 python3 scripts/summarize.py downloads/dataset --output reproduced_metrics
 ```
 
-The downloader verifies downloaded ZIP checksums and safely extracts every independent ZIP to one directory. To verify extracted data on macOS/Linux:
+The downloader verifies the source ZIP checksums and extracts only selected final files into `downloads/dataset/`. To verify extracted data on macOS/Linux:
 
 ```bash
 cd downloads/dataset
 shasum -a 256 -c SHA256SUMS.txt
 ```
 
-The summary script reads `role=paper_primary` entries only and writes run-level and language-level tables. It reports:
-
-* G2P valid-answer rate using archived parsed IPA and status; both all-item exact accuracy and answered-only exact accuracy; archived edit-count PER for all items and valid answers. Per-language rates and unweighted means across languages are separate from pooled micro rates.
-* IPA-QA parsed A–D answer rate and exact answer accuracy across all scored items.
-* Charsiu strict exact accuracy and strict PER over acquired rows only, with its 21-item gap explicitly left missing.
-
-These are aggregations of **archived scores**, not a new implementation of reference selection, IPA segmentation or feature extraction. Archived invalid/missing-output penalties are retained through their edit-count fields; no new penalty is invented. PFER is not recomputed. Do not present answered-only accuracy as all-item accuracy or a micro PER as a language-macro PER.
+The summary script reads the 41 `role=paper_primary` entries and writes condition-level and language-level metrics. It aggregates existing scores: G2P PER, exact accuracy and valid-answer rates, IPA-QA answer accuracy, and Charsiu strict accuracy/PER. Language means and pooled rates are separate. See [data definitions and usage](data.md) for scoring denominators, response states and interpretation.
 
 ## Paper figures and analyses
 
-The current compact analysis inputs and statistical tables are collected in [`data/summary/`](../data/summary). The manuscript images are in [`figures/`](../figures). Portable statistical and plotting commands, dependencies and the categorical-tier manuscript model are described in [`analysis/`](../analysis). The ten statistical plots can be generated without downloading the raw Release. The study-design diagram is provided as the archived manuscript PNG; its editable source is unavailable.
+The included [`data/summary/`](../data/summary) tables are sufficient to generate the ten statistical plots with R; the large raw Release is unnecessary for this step:
+
+```bash
+Rscript analysis/plot_figures.R --output outputs/figures
+```
+
+For statistical recomputation and the manuscript's categorical-tier model:
+
+```bash
+Rscript analysis/run_statistics.R --output outputs/statistics
+Rscript analysis/check_paper_models.R --output outputs/paper-model-checks
+```
+
+Dependencies and additional options are documented in [`analysis/`](../analysis). The archived manuscript images and available editable sources are in [`figures/`](../figures).
 
 ## Experimental configurations
 

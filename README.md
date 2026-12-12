@@ -42,11 +42,15 @@ data/                     experiment indexes and included summary data
 figures/                  manuscript figures with a figure-to-source index
 analysis/                 dataset preparation, statistical and plotting code
 scripts/                  download.py, organize.py, summarize.py
-docs/                     format, sources, reproduction and licensing
+docs/                     data.md, sources.md and reproduce.md
 metadata/                 experiment index, file checksums and release download list
 ```
 
-Downloaded condition folders use `data/<collection>/<task>/<model>/<dataset>/<condition>/`, with `scores.csv.gz`, `responses.jsonl.gz` and `config.json`. Names describe the task and condition rather than an unexplained experiment number. See [the naming guide](docs/layout.md).
+### Data paths and naming
+
+Downloaded results use `data/<collection>/<task>/<model>/<dataset>/<condition>/`, containing `scores.csv.gz`, `responses.jsonl.gz` and `config.json`. Collections are `paper`, `exploratory` and `shared`. Conditions name the shot count, reasoning effort, input representation and any distinct prompt strategy; stages are not separate directories.
+
+`variant` distinguishes experimental designs, while `run` is uniformly `final`. Names preserve meaningful model versions and dataset sizes; `mixed`, `unknown` and `unspecified` remain recorded settings. Supporting resources use descriptive names such as `language-specific-prompts`, `step-by-step-prompts` and `backend-comparison`. Stable entry IDs join metadata and results. Exact source-to-final paths and checksums are in [`metadata/files.csv`](metadata/files.csv).
 
 To regenerate the statistical figures directly from the included summary data:
 
@@ -60,12 +64,13 @@ See [analysis instructions](analysis) for statistical recomputation and source-d
 
 The paper-primary collection contains 28 LLM G2P conditions (108 languages; 604,800 scored records), 12 IPA-QA input conditions (six models × orthography/IPA; 72,000 scored records), and one CharsiuG2P baseline. The specialist baseline is evaluated across the same 108 languages. The final-only index contains 88 entries: 41 paper entries, 46 exploratory entries and one shared baseline source. Different experimental settings remain separate; intermediate runs are not counted as experiments.
 
-The compact index lists target, score and response counts separately and retains availability status. Field definitions and interpretation notes are in [data format](docs/data_format.md) and [data notes](docs/data_notes.md).
+The compact index lists target, score and response counts separately and retains availability status. Field definitions and interpretation notes are in [Data](docs/data.md).
 
 ## Documentation and reuse
 
-* [Data format](docs/data_format.md) · [Data sources](docs/data_sources.md) · [Reproduction](docs/reproduce.md)
-* [Data license](docs/data_license.md): CC BY-SA 4.0; original code is MIT licensed. Upstream rights remain in force.
+* [Data](docs/data.md): file formats, fields, scoring and usage.
+* [Sources and licensing](docs/sources.md): data attribution, CC BY-SA 4.0 dataset terms and MIT code license.
+* [Reproduction](docs/reproduce.md): download, verification, summaries, statistics and plotting.
 * [Complete machine-readable manifest](metadata/manifest_full.csv) · [File inventory and checksums](metadata/files.csv)
 
 Public data redact private endpoints, credential fields and internal path prefixes while preserving model answers and experimental prompts. Release checksums and recorded experimental settings are retained. This reorganization does not establish previously unobserved model settings or change scores.
