@@ -6,7 +6,7 @@ Repository folders:
 * `data/summary/`: analysis inputs, statistical tables and run/language aggregate metrics.
 * `scripts/`: download, layout conversion and score summarization.
 * `docs/`: data format, sources, reproduction and licensing.
-* `metadata/`: complete manifest, path mappings, release checksums and provenance.
+* `metadata/`: the complete experiment index, file inventory/checksums and Release download list.
 
 Downloaded experiment files follow:
 
@@ -38,7 +38,15 @@ The root `manifest.csv` has 12 columns: identity, collection, task, model, condi
 
 Score, response and entry-configuration files are grouped by model and explicit condition under `data/`; supporting resources use the descriptive names above under `resources/`. Stable entry IDs remain available for joining metadata and do not serve as unexplained directory order numbers.
 
-`metadata/path_map.csv` maps the selected final files from the original Release to the current layout. `metadata/final_selection.json` records which superseded entries are represented by each final result. Raw score, response and configuration bytes are preserved. Embedded paths in original configuration files and historical scripts retain their archival spelling; resolve them with this mapping. The historical analysis environment is not newly reconstructed by the directory change.
+`metadata/` contains only three files:
+
+| File | Purpose |
+|---|---|
+| `manifest_full.csv` | Complete records for the 88 final experiment entries |
+| `files.csv` | Source ZIP member, final path, byte size and SHA-256 for each selected file |
+| `release.json` | Source Release ZIP names, sizes and SHA-256 checksums |
+
+The single file inventory is used by the downloader to locate and verify final data. Raw score, response and configuration bytes are preserved. Paths embedded in acquired configurations retain their recorded source spelling.
 
 ## Paper artifacts
 
@@ -46,4 +54,4 @@ Score, response and entry-configuration files are grouped by model and explicit 
 
 ## Final-only delivery
 
-Every active entry represents the final available result for that experimental condition. Stage labels are absent from result directories. `run` is uniformly `final`; `variant` distinguishes genuine prompt/decoding designs. The downloader reads selected members directly from the source ZIPs and does not create an extracted intermediate archive. Original source inventories under `metadata/provenance/` are audit metadata, not additional datasets.
+Every active entry represents the final available result for that experimental condition. Stage labels are absent from result directories. `run` is uniformly `final`; `variant` distinguishes genuine prompt/decoding designs. The downloader reads selected members directly from the source ZIPs and does not create an extracted intermediate archive.

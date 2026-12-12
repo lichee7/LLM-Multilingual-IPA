@@ -43,7 +43,7 @@ figures/                  manuscript figures with a figure-to-source index
 analysis/                 dataset preparation, statistical and plotting code
 scripts/                  download.py, organize.py, summarize.py
 docs/                     format, sources, reproduction and licensing
-metadata/                 full manifest, path map, provenance and release checksums
+metadata/                 experiment index, file checksums and release download list
 ```
 
 Downloaded condition folders use `data/<collection>/<task>/<model>/<dataset>/<condition>/`, with `scores.csv.gz`, `responses.jsonl.gz` and `config.json`. Names describe the task and condition rather than an unexplained experiment number. See [the naming guide](docs/layout.md).
@@ -60,12 +60,12 @@ See [analysis instructions](analysis) for statistical recomputation and source-d
 
 The paper-primary collection contains 28 LLM G2P conditions (108 languages; 604,800 scored records), 12 IPA-QA input conditions (six models × orthography/IPA; 72,000 scored records), and one CharsiuG2P baseline. The specialist baseline is evaluated across the same 108 languages. The final-only index contains 88 entries: 41 paper entries, 46 exploratory entries and one shared baseline source. Different experimental settings remain separate; intermediate runs are not counted as experiments.
 
-The compact index lists target, score and response counts separately and retains availability status. Detailed field definitions and version relationships are grouped in [data format](docs/data_format.md), [data notes](docs/data_notes.md) and [provenance](metadata/provenance); these are needed when selecting independent experiments or reproducing analyses.
+The compact index lists target, score and response counts separately and retains availability status. Field definitions and interpretation notes are in [data format](docs/data_format.md) and [data notes](docs/data_notes.md).
 
 ## Documentation and reuse
 
 * [Data format](docs/data_format.md) · [Data sources](docs/data_sources.md) · [Reproduction](docs/reproduce.md)
 * [Data license](docs/data_license.md): CC BY-SA 4.0; original code is MIT licensed. Upstream rights remain in force.
-* [Complete machine-readable manifest](metadata/manifest_full.csv) · [Old-to-new paths](metadata/path_map.csv)
+* [Complete machine-readable manifest](metadata/manifest_full.csv) · [File inventory and checksums](metadata/files.csv)
 
-Public data redact private endpoints, credential fields and internal path prefixes while preserving model answers and experimental prompts. Existing v1.0.0 asset checksums and the original provenance records are retained. This reorganization does not establish previously unobserved model settings or change scores.
+Public data redact private endpoints, credential fields and internal path prefixes while preserving model answers and experimental prompts. Release checksums and recorded experimental settings are retained. This reorganization does not establish previously unobserved model settings or change scores.

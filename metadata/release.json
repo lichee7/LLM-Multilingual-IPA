@@ -1,7 +1,7 @@
 {
   "version": "v1.0.0",
   "date": "2026-12-12",
-  "extraction": "Each ZIP is independent. Extract all ZIPs into the same parent directory, yielding dataset/.",
+  "extraction": "The final-data downloader reads these independent ZIP parts directly and materializes selected files from metadata/files.csv.",
   "assets": [
     {
       "name": "llm-multilingual-ipa-v1.0.0-part01-of-05.zip",

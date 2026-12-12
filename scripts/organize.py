@@ -32,20 +32,19 @@ def safe_path(base, relative):
 
 def selection(repo_root=ROOT):
     repo_root = Path(repo_root)
-    inventory = {r['path']: r for r in rows(repo_root / 'metadata/provenance/files_v1.0.0.csv')}
-    mapping = rows(repo_root / 'metadata/path_map.csv')
+    mapping = rows(repo_root / 'metadata/files.csv')
     old_paths, destinations = set(), set()
     for row in mapping:
-        old, new = row['old_path'], row['new_path']
+        old, new = row['source_path'], row['path']
         safe_path(repo_root, old)
         safe_path(repo_root, new)
-        if old not in inventory or old in old_paths or new.casefold() in destinations:
+        if old in old_paths or new.casefold() in destinations:
             raise ValueError('Invalid or duplicate final selection: ' + old)
         old_paths.add(old)
         destinations.add(new.casefold())
     if not mapping:
         raise ValueError('The final selection is empty')
-    return [(r['old_path'], r['new_path'], inventory[r['old_path']]) for r in mapping]
+    return [(r['source_path'], r['path'], r) for r in mapping]
 
 def required_bytes(repo_root=ROOT):
     selected = sum(int(r['bytes']) for _, _, r in selection(repo_root))

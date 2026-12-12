@@ -32,7 +32,7 @@ def main():
     if destination.exists() and (not destination.is_dir() or any(destination.iterdir())):
         ap.error('dataset/ must be new or empty; existing files will not be overwritten')
     cache = args.assets_dir.resolve() if args.assets_dir else output / 'cache'
-    index = json.loads((ROOT / 'metadata/releases/v1.0.0.json').read_text())
+    index = json.loads((ROOT / 'metadata/release.json').read_text())
     archives, pending = [], []
     for item in index['assets']:
         name = item['name']
