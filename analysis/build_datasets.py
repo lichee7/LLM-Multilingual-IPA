@@ -349,7 +349,6 @@ g2p_specs = [
 
 all_g2p_lang = []
 calib_bins_rows = []
-micro_calib_summary = []
 
 for run_id, model, family, shot, reasoning, group, rows in g2p_specs:
     lrows, mp_all, mp_tier = parse_g2p_run(run_id, model, family, shot, reasoning, group, rows)
@@ -358,20 +357,6 @@ for run_id, model, family, shot, reasoning, group, rows in g2p_specs:
         for scope, pairs in [("All", mp_all), ("High", mp_tier["High"]), ("Medium", mp_tier["Medium"]), ("Low", mp_tier["Low"])]:
             if not pairs:
                 continue
-            ece = compute_ece(pairs)
-            auroc = compute_auroc(pairs)
-            brier = sum((p - y) ** 2 for p, y in pairs) / len(pairs)
-            mean_c = sum(p for p, _ in pairs) / len(pairs)
-            acc = sum(y for _, y in pairs) / len(pairs)
-            hc90 = [y for p, y in pairs if p >= 0.90]
-            acc90 = (sum(hc90) / len(hc90)) if hc90 else float("nan")
-            cov90 = len(hc90) / len(pairs)
-            micro_calib_summary.append({
-                "run_id": run_id, "model": model, "family": family, "tier": scope,
-                "n": len(pairs), "mean_conf": mean_c, "acc": acc, "ece": ece,
-                "brier": brier, "auroc": auroc, "hc90_n": len(hc90),
-                "cov90": cov90, "acc90": acc90, "hcer90": 1.0 - acc90 if not math.isnan(acc90) else float("nan")
-            })
             # 10 reliability bins
             bins = [[] for _ in range(10)]
             for p, y in pairs:
@@ -391,11 +376,6 @@ with open(os.path.join(OUT_DATA, "g2p_language_metrics.csv"), "w", newline="", e
     w = csv.DictWriter(fh, fieldnames=list(all_g2p_lang[0].keys()))
     w.writeheader()
     w.writerows(all_g2p_lang)
-
-with open(os.path.join(OUT_DATA, "g2p_core7_0s_micro_calibration.csv"), "w", newline="", encoding="utf-8") as fh:
-    w = csv.DictWriter(fh, fieldnames=list(micro_calib_summary[0].keys()))
-    w.writeheader()
-    w.writerows(micro_calib_summary)
 
 with open(os.path.join(OUT_DATA, "g2p_core7_0s_reliability_bins.csv"), "w", newline="", encoding="utf-8") as fh:
     w = csv.DictWriter(fh, fieldnames=list(calib_bins_rows[0].keys()))

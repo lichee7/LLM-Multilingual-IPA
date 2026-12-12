@@ -24,7 +24,7 @@ Rscript analysis/plot_figures.R --results-dir outputs/statistics --output output
 
 `run_statistics.R` runs RQ1–RQ4 analyses, including the 30 paired intervention contrasts, language bootstrap with B = 2,000 and seed 20261208, confidence reliability, Shapley decomposition and the reading-comprehension GLMM. The analysis suite contains the model specifications and comparisons used in the manuscript.
 
-`check_paper_models.R` independently implements the manuscript's categorical-tier model with crossed language/model intercepts on the balanced 108 × 7 design. It also computes categorical Shapley decompositions and supplementary script/coupling checks. Its `rq1_tier_crossed_model_*.csv` outputs correspond to the manuscript's categorical-tier model.
+`check_paper_models.R` independently implements the manuscript's categorical-tier model with crossed language/model intercepts on the balanced 108 × 7 design. It also computes categorical Shapley decompositions and supplementary script/coupling checks. Its `rq1/tier_model_*.csv` outputs correspond to the manuscript's categorical-tier model.
 
 All R programs accept `--data-dir`; plotting and paper-model checks also accept `--results-dir`. Input defaults are repository-relative, so commands can be invoked from another working directory.
 

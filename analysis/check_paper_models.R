@@ -13,6 +13,7 @@ DATA_DIR <- option("--data-dir", file.path(ROOT, "data", "summary", "inputs"))
 RES_DIR <- option("--results-dir", file.path(ROOT, "data", "summary", "statistics"))
 out <- option("--output", file.path(ROOT, "outputs", "paper-model-checks"))
 dir.create(out, recursive=TRUE, showWarnings=FALSE)
+for (rq in c("rq1", "rq2", "rq3", "rq4")) dir.create(file.path(out, rq), recursive=TRUE, showWarnings=FALSE)
 meta <- read.csv(file.path(DATA_DIR,'language_metadata_108.csv'))
 g <- read.csv(file.path(DATA_DIR,'g2p_language_metrics.csv'))
 g <- merge(g[g$shot==0 & g$reasoning=='off' & g$group=='core7',],meta,by='iso')
@@ -25,7 +26,7 @@ cat('Independent main-text recomputation\n')
 print(friedman.test(t(tapply(g$per_pct,list(g$iso,g$model),identity))))
 print(friedman.test(t(tapply(g$wer_pct,list(g$iso,g$model),identity))))
 cat('RQ2 mean of language-level model means AUROC\n')
-r <- read.csv(file.path(RES_DIR,'rq2_lang_level_calibration.csv'))
+r <- read.csv(file.path(RES_DIR,'rq2/calibration_by_language.csv'))
 print(mean(r$auroc,na.rm=TRUE))
 
 # A balanced crossed-intercept model decomposes into orthogonal language,
@@ -53,11 +54,11 @@ fit <- function(form,method='REML') {
 f<-fit(~tier+script+family)
 co<-data.frame(term=names(f$beta),estimate=f$beta,se=f$se)
 cat('Table3 independent REML estimates / SE\n');print(co)
-write.csv(co,file.path(out,'rq1_tier_crossed_model_coefficients.csv'),row.names=FALSE)
+write.csv(co,file.path(out,'rq1/tier_model_coefficients.csv'),row.names=FALSE)
 full<-fit(~tier+script+family,'ML')
 lrt<-data.frame(block=c('tier','script','family'),df=c(2,4,7),chi2=c(2*(fit(~script+family,'ML')$nll-full$nll),2*(fit(~tier+family,'ML')$nll-full$nll),2*(fit(~tier+script,'ML')$nll-full$nll)))
 lrt$p<-pchisq(lrt$chi2,lrt$df,lower.tail=FALSE);lrt$p_holm<-p.adjust(lrt$p,'holm')
-print(lrt);write.csv(lrt,file.path(out,'rq1_tier_crossed_model_LRT.csv'),row.names=FALSE)
+print(lrt);write.csv(lrt,file.path(out,'rq1/tier_model_tests.csv'),row.names=FALSE)
 
 # Exact three-block Shapley R2 for the specified categorical tiers.
 shap <- function(dat,y) {
@@ -92,7 +93,7 @@ print(z[z$script_category %in% c('Abugida','Logographic (Han)'),]);write.csv(z,f
 cat('Non-Latin vs Latin gaps by model\n')
 z<-aggregate(delta_pp~model+is_latin,q,mean);print(z)
 
-cou<-read.csv(file.path(RES_DIR,'rq4_coupled_6model_mean_60.csv'))
+cou<-read.csv(file.path(RES_DIR,'rq4/coupling_mean.csv'))
 cou<-merge(cou,aggregate(token_tax~iso,q,function(x)mean(x,na.rm=TRUE)),by='iso')
 base<-lm(delta_pp~script_category+macro_family,cou);plus<-update(base,.~.+per_pct)
 taxbase<-lm(delta_pp~per_pct,cou);taxplus<-update(taxbase,.~.+token_tax)

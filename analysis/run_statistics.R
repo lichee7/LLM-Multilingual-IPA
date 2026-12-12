@@ -38,6 +38,7 @@ option <- function(name, default) {
 DATA_DIR <- option("--data-dir", file.path(ROOT, "data", "summary", "inputs"))
 RES_DIR <- option("--output", file.path(ROOT, "outputs", "statistics"))
 dir.create(RES_DIR, showWarnings = FALSE, recursive = TRUE)
+for (rq in c("rq1", "rq2", "rq3", "rq4")) dir.create(file.path(RES_DIR, rq), recursive=TRUE, showWarnings=FALSE)
 
 sink(file.path(RES_DIR, "full_statistical_report.txt"), split = TRUE)
 
@@ -233,7 +234,7 @@ op_sum <- do.call(rbind, lapply(unique(g2p$run_id), function(rid) {
   )
 }))
 print(op_sum, digits = 3, row.names = FALSE)
-write.csv(op_sum, file.path(RES_DIR, "prelim_operational_diagnostics.csv"), row.names = FALSE)
+write.csv(op_sum, file.path(RES_DIR, "rq3/response_quality.csv"), row.names = FALSE)
 
 # ============================================================================
 # RQ1: HOW UNEQUAL IS LLM G2P PERFORMANCE, AND WHAT EXPLAINS THIS DISPARITY?
@@ -286,7 +287,7 @@ rq1_disp_rows <- lapply(c(CORE7_MODELS, "7-Model Mean"), function(mname) {
 rq1_disp <- do.call(rbind, rq1_disp_rows)
 cat("1B. Cross-Lingual PER Disparity (SD & Low-High Gap with 95% Language-Bootstrap CIs):\n")
 print(rq1_disp, digits = 3, row.names = FALSE)
-write.csv(rq1_disp, file.path(RES_DIR, "rq1_disparity_summary.csv"), row.names = FALSE)
+write.csv(rq1_disp, file.path(RES_DIR, "rq1/disparity.csv"), row.names = FALSE)
 
 # Specialist baseline: CharsiuG2P (R200, 108 languages) for Fig 1 comparison
 charsiu <- read.csv(file.path(DATA_DIR, "charsiu_r200_lang_level.csv"), stringsAsFactors = FALSE)
@@ -315,7 +316,7 @@ ch_sum <- data.frame(
 )
 cat("\n    [Baseline: CharsiuG2P on R200 (108 languages)]:\n")
 print(ch_sum, digits = 3, row.names = FALSE)
-write.csv(ch_sum, file.path(RES_DIR, "rq1_charsiu_baseline_summary.csv"), row.names = FALSE)
+write.csv(ch_sum, file.path(RES_DIR, "rq1/charsiu_baseline.csv"), row.names = FALSE)
 
 # Also check Kruskal-Wallis + Dunn on 7-Model Mean PER & WER across resource tiers
 kw_rq1_per <- kruskal.test(per_pct ~ tier3, data = lang_mean_0s)
@@ -352,14 +353,14 @@ wer_summary_df <- data.frame(
   kw_H = as.numeric(kw_rq1_wer$statistic), kw_p = kw_rq1_wer$p.value,
   stringsAsFactors = FALSE
 )
-write.csv(wer_summary_df, file.path(RES_DIR, "rq1_wer_mean_summary.csv"), row.names = FALSE)
-write.csv(dn_rq1_wer, file.path(RES_DIR, "rq1_wer_dunn.csv"), row.names = FALSE)
+write.csv(wer_summary_df, file.path(RES_DIR, "rq1/wer_summary.csv"), row.names = FALSE)
+write.csv(dn_rq1_wer, file.path(RES_DIR, "rq1/wer_pairwise_tests.csv"), row.names = FALSE)
 
 # Top 5 best and worst languages (7-Model Mean PER)
 ord_lang <- lang_mean_0s[order(lang_mean_0s$per_pct), c("iso", "language_name", "tier3", "abaqus_score", "script_category", "macro_family", "per_pct")]
 cat("\n    Top 5 lowest-PER languages (7-Model Mean):\n"); print(head(ord_lang, 5), digits = 3, row.names = FALSE)
 cat("    Top 5 highest-PER languages (7-Model Mean):\n"); print(tail(ord_lang, 5), digits = 3, row.names = FALSE)
-write.csv(ord_lang, file.path(RES_DIR, "rq1_108_languages_ranked.csv"), row.names = FALSE)
+write.csv(ord_lang, file.path(RES_DIR, "rq1/language_ranking.csv"), row.names = FALSE)
 
 # 1C. The manuscript categorical-tier crossed-intercept model is implemented
 # in check_paper_models.R and has its own coefficient and block-LRT outputs.
@@ -406,7 +407,7 @@ sh_wer_nonhan_t3$spec <- "WER: Non-Han ABAQUS 3-Tier (n=95)"
 
 sh_all <- rbind(sh_tier3, sh_wer_tier3, sh_nonhan_t3, sh_wer_nonhan_t3)
 print(sh_all, digits = 4, row.names = FALSE)
-write.csv(sh_all, file.path(RES_DIR, "rq1_shapley_r2.csv"), row.names = FALSE)
+write.csv(sh_all, file.path(RES_DIR, "rq1/shapley_r2.csv"), row.names = FALSE)
 
 # ============================================================================
 # RQ2: TO WHAT EXTENT DO VERBALIZED CONFIDENCE SCORES REFLECT CORRECTNESS?
@@ -478,7 +479,7 @@ rq2_mod_rows[[length(rq2_mod_rows) + 1]] <- data.frame(
 rq2_mod_df <- do.call(rbind, rq2_mod_rows)
 cat("2A. High-Confidence Accuracy (Acc@90) and Coverage@90 by Model (95% Language-Bootstrap CIs):\n")
 print(rq2_mod_df, digits = 3, row.names = FALSE)
-write.csv(rq2_mod_df, file.path(RES_DIR, "rq2_acc90_by_model.csv"), row.names = FALSE)
+write.csv(rq2_mod_df, file.path(RES_DIR, "rq2/confidence_by_model.csv"), row.names = FALSE)
 
 # 2B. Resource-tier differences in Acc@90, ECE, AUROC
 #     Unit = language (n=108), taking cross-model average first!
@@ -488,7 +489,7 @@ rq2_lang <- merge(
             data = c7_0s, FUN = function(x) mean(x, na.rm = TRUE), na.action = na.pass),
   meta, by = "iso", all.x = TRUE
 )
-write.csv(rq2_lang, file.path(RES_DIR, "rq2_lang_level_calibration.csv"), row.names = FALSE)
+write.csv(rq2_lang, file.path(RES_DIR, "rq2/calibration_by_language.csv"), row.names = FALSE)
 
 rq2_kw_rows <- list()
 rq2_dunn_rows <- list()
@@ -519,8 +520,8 @@ rq2_dunn_df <- do.call(rbind, rq2_dunn_rows)
 print(rq2_kw_df, digits = 4, row.names = FALSE)
 cat("\n    Dunn's Post-Hoc Pairwise Comparisons (Holm-adjusted within each metric):\n")
 print(rq2_dunn_df[, c("metric", "group1", "group2", "mean1", "mean2", "z", "p_raw", "p_holm")], digits = 4, row.names = FALSE)
-write.csv(rq2_kw_df, file.path(RES_DIR, "rq2_tier_kruskal.csv"), row.names = FALSE)
-write.csv(rq2_dunn_df, file.path(RES_DIR, "rq2_tier_dunn.csv"), row.names = FALSE)
+write.csv(rq2_kw_df, file.path(RES_DIR, "rq2/tier_tests.csv"), row.names = FALSE)
+write.csv(rq2_dunn_df, file.path(RES_DIR, "rq2/tier_pairwise_tests.csv"), row.names = FALSE)
 
 # Aggregate grouped reliability bins across the 7 core models (weighted by bin n)
 rel_tier <- rel_bin[rel_bin$tier %in% c("High", "Medium", "Low"), ]
@@ -534,7 +535,7 @@ rel_sd <- aggregate(mean_acc ~ tier + bin, data = rel_tier, FUN = function(x) 10
 names(rel_sd)[3] <- "acc_sd_models"
 rel_agg <- merge(rel_agg, rel_sd, by = c("tier", "bin"), all.x = TRUE)
 rel_agg <- rel_agg[order(rel_agg$tier, rel_agg$bin), ]
-write.csv(rel_agg, file.path(RES_DIR, "rq2_reliability_by_tier.csv"), row.names = FALSE)
+write.csv(rel_agg, file.path(RES_DIR, "rq2/reliability_by_tier.csv"), row.names = FALSE)
 
 # ============================================================================
 # RQ3: HOW DO IMPROVEMENT TECHNIQUES AFFECT PERFORMANCE AND DISPARITIES?
@@ -629,7 +630,7 @@ cat("Table 2: Summary of Improvement Techniques — PER, Disparity Changes (95% 
 print(tab2_df[, c("comparison", "per_before", "per_after", "dper", "dsd", "dsd_lo", "dsd_hi",
                   "dgap", "dgap_lo", "dgap_hi", "wilcox_p_holm", "gain_rho", "gain_p_holm")],
       digits = 3, row.names = FALSE)
-write.csv(tab2_df, file.path(RES_DIR, "table2_rq3_summary.csv"), row.names = FALSE)
+write.csv(tab2_df, file.path(RES_DIR, "rq3/intervention_comparisons.csv"), row.names = FALSE)
 
 # Per-model Friedman test for Reasoning Effort (0s)
 cat("\n3B. Per-Model Friedman Tests Across Reasoning Effort Levels (0s):\n")
@@ -650,7 +651,7 @@ fr_rq3_rows <- lapply(fr_specs, function(sp) {
 fr_rq3_df <- do.call(rbind, fr_rq3_rows)
 fr_rq3_df$p_holm <- p.adjust(fr_rq3_df$p_value, method = "holm")
 print(fr_rq3_df, digits = 4, row.names = FALSE)
-write.csv(fr_rq3_df, file.path(RES_DIR, "rq3_reasoning_friedman.csv"), row.names = FALSE)
+write.csv(fr_rq3_df, file.path(RES_DIR, "rq3/reasoning_tests.csv"), row.names = FALSE)
 
 # 3C. Shot x Effort Factorial LMM per model (2x4 Qwen3.8-27B, 2x3 GLM-5.3-Flash):
 #     PER ~ shot * effort + shot * resource + effort * resource + (1 | language)
@@ -708,8 +709,8 @@ cat("    Fixed Effects (res_c = centered ABAQUS/10):\n")
 print(rq3_lmm_coef[, c("model", "term", "estimate", "se", "t_value", "p_value")], digits = 3, row.names = FALSE)
 cat("\n    Interaction Likelihood-Ratio Tests (Holm-adjusted within model):\n")
 print(rq3_lmm_lrt, digits = 4, row.names = FALSE)
-write.csv(rq3_lmm_coef, file.path(RES_DIR, "rq3_shot_effort_lmm_coef.csv"), row.names = FALSE)
-write.csv(rq3_lmm_lrt,  file.path(RES_DIR, "rq3_shot_effort_lmm_lrt.csv"),  row.names = FALSE)
+write.csv(rq3_lmm_coef, file.path(RES_DIR, "rq3/shot_effort_coefficients.csv"), row.names = FALSE)
+write.csv(rq3_lmm_lrt,  file.path(RES_DIR, "rq3/shot_effort_tests.csv"),  row.names = FALSE)
 
 # Also save per-tier means for all conditions needed by Fig 6, Fig 7, Fig 8
 fig_tier_means <- do.call(rbind, lapply(unique(g2p$run_id), function(rid) {
@@ -726,7 +727,7 @@ fig_tier_means <- do.call(rbind, lapply(unique(g2p$run_id), function(rid) {
     stringsAsFactors = FALSE
   )
 }))
-write.csv(fig_tier_means, file.path(RES_DIR, "rq3_all_conditions_tier_means.csv"), row.names = FALSE)
+write.csv(fig_tier_means, file.path(RES_DIR, "rq3/condition_means.csv"), row.names = FALSE)
 
 # ============================================================================
 # RQ4: HOW DOES CROSS-LINGUAL PHONOLOGICAL INEQUITY MANIFEST IN IPA-QA?
@@ -824,7 +825,7 @@ cat("4A & 4B. IPA Comprehension Loss (Paired Wilcoxon) & Language Heterogeneity 
 print(rq4_wilc_glmm[, c("model", "ortho_mean", "ipa_mean", "delta_mean", "delta_min", "delta_max",
                         "wilcox_p_holm", "glmm_chi2", "glmm_p_holm", "glmm_sigma_item", "glmm_conv")],
       digits = 3, row.names = FALSE)
-write.csv(rq4_wilc_glmm, file.path(RES_DIR, "rq4_wilcoxon_glmm.csv"), row.names = FALSE)
+write.csv(rq4_wilc_glmm, file.path(RES_DIR, "rq4/comprehension_tests.csv"), row.names = FALSE)
 
 # 4C. Table 3: Does IPA amplify orthographic disparity? (Probability scale AND Log-odds scale!)
 # Note: For accuracy, Gap_HL = High - Low (positive = High outperforms Low) OR Low - High (negative).
@@ -884,14 +885,14 @@ cat("\n    [Log-Odds Scale Verification]:\n")
 print(tab3_df[, c("model", "sd_ortho_lo", "sd_ipa_lo", "dsd_logit", "dsd_logit_lo", "dsd_logit_hi",
                   "nh_ortho_lo", "nh_ipa_lo", "dnh_logit", "dnh_logit_lo", "dnh_logit_hi",
                   "lh_ortho_lo", "lh_ipa_lo", "dlh_logit")], digits = 3, row.names = FALSE)
-write.csv(tab3_df, file.path(RES_DIR, "table3_rq4_disparity.csv"), row.names = FALSE)
+write.csv(tab3_df, file.path(RES_DIR, "rq4/disparity.csv"), row.names = FALSE)
 
 # 4D. Cross-task consistency with G2P (shared 60 languages): per-model Spearman rho
 cat("\n4D. Cross-Task Coupling with Same-Model Word-Level G2P PER (60 Shared Languages; Spearman + Holm):\n")
 g2p_0s_qa6 <- g2p[g2p$group == "core7" & g2p$shot == 0 & g2p$model %in% QA6_MODELS,
                   c("model", "iso", "per_pct", "wer_pct")]
 coupled <- merge(qa_lang, g2p_0s_qa6, by = c("model", "iso"))
-write.csv(coupled, file.path(RES_DIR, "rq4_coupled_6models_360.csv"), row.names = FALSE)
+write.csv(coupled, file.path(RES_DIR, "rq4/coupling_by_model.csv"), row.names = FALSE)
 
 rq4_sp_rows <- lapply(QA6_MODELS, function(mname) {
   sub <- coupled[coupled$model == mname, ]
@@ -913,14 +914,14 @@ rq4_sp$p_per_ortho_holm <- p.adjust(rq4_sp$p_per_ortho, method = "holm")
 print(rq4_sp[, c("model", "n_shared", "rho_per_ipa", "p_per_ipa_holm",
                  "rho_per_delta", "p_per_delta_holm", "rho_per_ortho", "p_per_ortho_holm")],
       digits = 4, row.names = FALSE)
-write.csv(rq4_sp, file.path(RES_DIR, "rq4_g2p_spearman.csv"), row.names = FALSE)
+write.csv(rq4_sp, file.path(RES_DIR, "rq4/correlation_by_model.csv"), row.names = FALSE)
 
 # Also compute 6-Model Mean cross-task correlations (PER vs Delta/IPA AND WER vs Delta/IPA) for Fig 10!
 coup_mean <- merge(
   aggregate(cbind(per_pct, wer_pct, ortho_pct, ipa_pct, delta_pp) ~ iso, data = coupled, FUN = mean),
   meta, by = "iso", all.x = TRUE
 )
-write.csv(coup_mean, file.path(RES_DIR, "rq4_coupled_6model_mean_60.csv"), row.names = FALSE)
+write.csv(coup_mean, file.path(RES_DIR, "rq4/coupling_mean.csv"), row.names = FALSE)
 
 sp_per_del <- suppressWarnings(cor.test(coup_mean$per_pct, coup_mean$delta_pp, method = "spearman", exact = FALSE))
 sp_per_ipa <- suppressWarnings(cor.test(coup_mean$per_pct, coup_mean$ipa_pct,  method = "spearman", exact = FALSE))
@@ -945,11 +946,11 @@ rq4_mean_sp$p_delta_holm <- p.adjust(rq4_mean_sp$p_delta, method = "holm")
 rq4_mean_sp$p_ipa_holm   <- p.adjust(rq4_mean_sp$p_ipa,   method = "holm")
 cat("\n4D (Aggregate 6-Model Mean across 60 Shared Languages: G2P PER vs WER Coupling):\n")
 print(rq4_mean_sp, digits = 4, row.names = FALSE)
-write.csv(rq4_mean_sp, file.path(RES_DIR, "rq4_g2p_6model_mean_spearman.csv"), row.names = FALSE)
+write.csv(rq4_mean_sp, file.path(RES_DIR, "rq4/correlation_mean.csv"), row.names = FALSE)
 
 # Also save 6-model language-level IPA-QA summary sorted by tier3 & delta for Fig 9
 qa_mean_lang <- qa_mean_lang[order(qa_mean_lang$tier3, qa_mean_lang$delta_pp), ]
-write.csv(qa_mean_lang, file.path(RES_DIR, "rq4_60_languages_summary.csv"), row.names = FALSE)
+write.csv(qa_mean_lang, file.path(RES_DIR, "rq4/comprehension_by_language.csv"), row.names = FALSE)
 
 cat("\n========================================================================\n")
 cat("ALL STATISTICAL ANALYSES COMPLETE.\n")
