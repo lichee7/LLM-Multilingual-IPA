@@ -1,0 +1,13 @@
+# Usage notes for v1.0.0
+
+* CharsiuG2P covers 21,579 of the 21,600 R200 targets; 15 `cmn` and six `nya` targets were not found in the acquired native output source. No outputs or scores were fabricated for them. The same full native source is also archived as a shared source in the exploratory partition.
+* Two independent GLM IPA-QA high source archives (the initial 6,000-item batch and a 17-item rerun batch) are pending. The merged final 6,000-item result is available. Pending versions are not 6,017 additional independent evaluation items.
+* Scores, complete API objects, reply-text-only records, native outputs and event-only records are distinct archival levels. Consult the manifest counts. `full_api` can include null content, reasoning only, invalid JSON or a length finish reason.
+* A `stop` finish reason does not prove that a final answer exists. Conversely, `invalid_json` does not prove refusal. Inspect final content separately from reasoning and check parsing rules.
+* Paper xhigh results use the merged post-rerun versions. Original pre-rerun 0/5-shot results are under run history. They must not be pooled as additional conditions. Original and merged records can overlap substantially.
+* Some exploratory files have a broader language or word inventory, different prompting regimes, or an unknown historical model snapshot. Directory/model labels are experimental labels as recorded; they do not independently establish vendor model identity. Observed API model IDs are retained where available.
+* In the localized-prompt 108-language subset, 68 use the target language and 40 use a fallback language; do not describe all 108 as target-language prompting, or all fallback prompts as English.
+* Some original runtime protocols and software environment versions could not be recovered. Each entry has a descriptor, but a descriptor-only status must not be reported as a complete launch configuration.
+* Historical analysis scripts retain historical input-layout assumptions (with private path prefixes redacted). They are archived for traceability, not advertised as an end-to-end portable workflow. The portable summary script reproduces basic score aggregation; it does not rerun model inference or all manuscript statistical models.
+* PFER is not present in every score schema. Do not substitute PER for PFER or compute a pooled feature rate from unrelated denominators. The v1.0.0 portable summary does not recompute phonological features.
+* Reasoning traces may contain speculative or incorrect claims. They are model observations, not validated phonological reference material. This evaluation sample does not represent all languages or communities.

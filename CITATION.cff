@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this versioned dataset release and the underlying datasets described in DATA_SOURCES.md."
+type: dataset
+title: "LLM Multilingual IPA: G2P and IPA-QA experimental data"
+authors:
+  - name: "lichee7 (repository maintainer)"
+version: 1.0.0
+date-released: 2026-12-12
+url: "https://github.com/lichee7/LLM-Multilingual-IPA"
+repository-code: "https://github.com/lichee7/LLM-Multilingual-IPA"
+license: CC-BY-SA-4.0

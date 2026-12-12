@@ -1,0 +1,37 @@
+{
+  "version": "v1.0.0",
+  "date": "2026-12-12",
+  "extraction": "Each ZIP is independent. Extract all ZIPs into the same parent directory, yielding dataset/.",
+  "assets": [
+    {
+      "name": "llm-multilingual-ipa-v1.0.0-part01-of-05.zip",
+      "bytes": 780144312,
+      "sha256": "88fcf9c48d7d11d87f3e3acce5e932b64b123b17cdfb0708770125d40cb08c79",
+      "files": 64
+    },
+    {
+      "name": "llm-multilingual-ipa-v1.0.0-part02-of-05.zip",
+      "bytes": 825478976,
+      "sha256": "7b566e7e5e3519da15a1e7c28403b456b71fd43be985e659447dd013eacf3d80",
+      "files": 152
+    },
+    {
+      "name": "llm-multilingual-ipa-v1.0.0-part03-of-05.zip",
+      "bytes": 746396181,
+      "sha256": "71ff25f7307b43f764555f953754fe7d1ae84b2b749313e005bdff27483bfac5",
+      "files": 11
+    },
+    {
+      "name": "llm-multilingual-ipa-v1.0.0-part04-of-05.zip",
+      "bytes": 770142563,
+      "sha256": "66796aa377d6943067a43a7e2e3d27569131569c9cbae04d6ba92bf964708563",
+      "files": 48
+    },
+    {
+      "name": "llm-multilingual-ipa-v1.0.0-part05-of-05.zip",
+      "bytes": 707958970,
+      "sha256": "1c2a49190e1bd6db3758d48d278b1ab2d4010e487686b527c826e5cf94d83275",
+      "files": 198
+    }
+  ]
+}
