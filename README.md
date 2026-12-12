@@ -74,3 +74,8 @@ The compact index lists target, score and response counts separately and retains
 * [Complete machine-readable manifest](metadata/manifest_full.csv) · [File inventory and checksums](metadata/files.csv)
 
 Public data redact private endpoints, credential fields and internal path prefixes while preserving model answers and experimental prompts. Release checksums and recorded experimental settings are retained. This reorganization does not establish previously unobserved model settings or change scores.
+
+
+## Raw response archives
+
+R200 raw responses for GLM-5.3 Flash, Qwen3.5-27B, GPT-6.1 Sol and GPT-6.2 Sol are available in [v1.0.1](https://github.com/lichee7/LLM-Multilingual-IPA/releases/tag/v1.0.1), with file formats and SHA-256 checksums.
