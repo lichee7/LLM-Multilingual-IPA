@@ -3,7 +3,7 @@
 Repository folders:
 
 * `data/`: task-specific experiment indexes; downloaded scores and responses use this same structure.
-* `results/`: precomputed run-level and language-level paper metrics.
+* `data/summary/`: analysis inputs, statistical tables and run/language aggregate metrics.
 * `scripts/`: download, layout conversion and score summarization.
 * `docs/`: data format, sources, reproduction and licensing.
 * `metadata/`: complete manifest, path mappings, release checksums and provenance.
@@ -39,3 +39,7 @@ The root `manifest.csv` has 12 columns: identity, collection, task, model, condi
 Score, response and entry-configuration files are grouped by model and explicit condition under `data/`; supporting resources use the descriptive names above under `resources/`. Stable entry IDs remain available for joining metadata and do not serve as unexplained directory order numbers.
 
 `metadata/path_map.csv` maps all 471 original public file paths to the new layout. Raw score, response and configuration bytes are preserved. Embedded paths in original configuration files and historical scripts retain their archival spelling; resolve them with this mapping. The historical analysis environment is not newly reconstructed by the directory change.
+
+## Paper artifacts
+
+`data/summary/inputs/` contains derived inputs, `data/summary/statistics/` contains statistical tables, and `data/summary/metrics/` contains the public score aggregates formerly under `results/`. Executable programs are under `analysis/`, and the 12 exact manuscript images are under `figures/`. Figure numbers are recorded in `figures/index.csv`; names describe content.

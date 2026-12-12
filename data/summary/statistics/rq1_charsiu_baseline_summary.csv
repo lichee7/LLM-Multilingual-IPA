@@ -1,0 +1,2 @@
+"model","overall_per","median_per","overall_wer","high_per","med_per","low_per","sd_per","sd_lo","sd_hi","gap_lh","gap_lo","gap_hi","supported_n","supported_per","unsupported_n","unsupported_per","rho_with_7model_mean","p_with_7model_mean"
+"CharsiuG2P (Baseline)",50.7742674588787,48.066785467875,82.4373806796487,40.8365885292354,58.7137008531278,70.0383288981087,38.2220761374093,26.8539597029926,50.2733254725391,29.2017403688733,13.9167750942084,43.9513319011091,45,29.6909432070884,63,65.833784781586,0.693694208656054,8.65649014696886e-17

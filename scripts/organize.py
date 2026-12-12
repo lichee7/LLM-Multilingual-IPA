@@ -81,7 +81,7 @@ def organize_dataset(source, output, repo_root=ROOT):
     for name in ['README.md', 'CITATION.cff', 'LICENSE', 'manifest.csv']:
         if (repo_root / name).is_file():
             overlay.append(repo_root / name)
-    for name in ['docs', 'metadata', 'results', 'scripts', 'data']:
+    for name in ['docs', 'metadata', 'scripts', 'analysis', 'figures', 'data']:
         if (repo_root / name).is_dir():
             overlay.extend(p for p in (repo_root / name).rglob('*') if p.is_file() and '__pycache__' not in p.parts)
     for src in overlay:

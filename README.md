@@ -12,7 +12,9 @@ Experimental data for **Cross-lingual Equity in the Phonological Competence of L
 | Historical conditions / 历史条件 | [data/history](data/history) |
 | Shared source data / 共享来源 | [data/shared](data/shared) |
 | All conditions / 精简总索引 | [manifest.csv](manifest.csv) |
-| Aggregate results / 汇总指标 | [results](results) |
+| Summary data / 汇总数据 | [data/summary](data/summary) |
+| Manuscript figures / 论文用图 | [figures](figures) |
+| Analysis and plotting / 分析与绘图代码 | [analysis](analysis) |
 
 ## Download and reproduce
 
@@ -23,7 +25,7 @@ python3 scripts/download.py --output downloads
 python3 scripts/summarize.py downloads/dataset --output reproduced_metrics
 ```
 
-The downloader verifies the fixed [v1.0.0 Release](https://github.com/lichee7/LLM-Multilingual-IPA/releases/tag/v1.0.0), extracts its independent ZIP parts and creates the organized layout below. The original extracted release remains under `downloads/archive-v1.0.0/`. GitHub's automatic Source code ZIP contains documentation, indexes and utilities; download the data through the script or Release assets.
+The downloader verifies the fixed [v1.0.0 Release](https://github.com/lichee7/LLM-Multilingual-IPA/releases/tag/v1.0.0), extracts its independent ZIP parts and creates the organized layout below. The original extracted release remains under `downloads/archive-v1.0.0/`. GitHub's automatic Source code ZIP includes figures, analysis code and summary data. Large per-item score/response archives are distributed through the Release assets.
 
 ## Layout
 
@@ -32,13 +34,15 @@ README.md                 project overview and navigation
 manifest.csv              compact 12-column experiment index
 CITATION.cff              citation metadata
 LICENSE                   code license
-data/                     experiment indexes; data appear here after download
+data/                     experiment indexes and included summary data
   paper/g2p/              paper transcription conditions
   paper/ipa-qa/           paper comprehension conditions
   exploratory/            additional experiments
   history/                historical conditions and batch availability
   shared/                 shared full-vocabulary sources
-results/                  run-level and language-level paper metrics
+  summary/                analysis inputs, statistics and aggregate metrics
+figures/                  manuscript figures with a figure-to-source index
+analysis/                 dataset preparation, statistical and plotting code
 scripts/                  download.py, organize.py, summarize.py
 docs/                     format, sources, reproduction and licensing
 metadata/                 full manifest, path map, provenance and release checksums
@@ -46,9 +50,17 @@ metadata/                 full manifest, path map, provenance and release checks
 
 Downloaded condition folders use `data/<collection>/<task>/<model>/<dataset>/<condition>/`, with `scores.csv.gz`, `responses.jsonl.gz` and `config.json`. Names describe the task and condition rather than an unexplained experiment number. See [the naming guide](docs/layout.md).
 
+To regenerate the statistical figures directly from the included summary data:
+
+```bash
+Rscript analysis/plot_figures.R --output outputs/figures
+```
+
+See [analysis instructions](analysis) for statistical recomputation and source-data preparation, and [the figure index](figures/index.csv) for the mapping to manuscript figure numbers.
+
 ## Scope
 
-The paper-primary collection contains 28 LLM G2P conditions (108 languages; 604,800 scored records), 12 IPA-QA input conditions (six models × orthography/IPA; 72,000 scored records), and one CharsiuG2P baseline. The baseline has 21,600 target items and 21,579 archived scored items. Additional experiments are separate from the current manuscript's primary conditions.
+The paper-primary collection contains 28 LLM G2P conditions (108 languages; 604,800 scored records), 12 IPA-QA input conditions (six models × orthography/IPA; 72,000 scored records), and one CharsiuG2P baseline. The specialist baseline is evaluated across the same 108 languages. Additional experiments are separate from the current manuscript's primary conditions.
 
 The compact index lists target, score and response counts separately and retains availability status. Detailed field definitions and version relationships are grouped in [data format](docs/data_format.md), [data notes](docs/data_notes.md) and [provenance](metadata/provenance); these are needed when selecting independent experiments or reproducing analyses.
 

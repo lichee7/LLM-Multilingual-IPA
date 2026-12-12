@@ -1,0 +1,109 @@
+"iso","language_name","tier3","abaqus_score","script_category","macro_family","per_pct"
+"fra","French","High",96.48,"Latin Alphabet","Indo-European",6.21651064760484
+"bcl","Central Bikol","Medium",40.8,"Latin Alphabet","Austronesian",7.44504890158384
+"ceb","Cebuano","High",71.46,"Latin Alphabet","Austronesian",8.2484283546499
+"tgl","Tagalog","High",73.53,"Latin Alphabet","Austronesian",9.43231593680836
+"msa","Malay (macrolanguage)","Medium",NA,"Latin Alphabet","Austronesian",10.3922249754291
+"eng","English","High",99.43,"Latin Alphabet","Indo-European",10.4563372887366
+"spa","Spanish","High",98.9,"Latin Alphabet","Indo-European",10.7179793111672
+"ron","Romanian","High",82.6,"Latin Alphabet","Indo-European",10.769282159201
+"ind","Indonesian","High",91.91,"Latin Alphabet","Austronesian",11.49071601263
+"ita","Italian","High",89.39,"Latin Alphabet","Indo-European",11.8423948932424
+"haw","Hawaiian","Medium",64.19,"Latin Alphabet","Austronesian",11.9188503803888
+"pol","Polish","High",80.56,"Latin Alphabet","Indo-European",13.9764683173407
+"tgk","Tajik","High",69.58,"Non-Latin Alphabet","Indo-European",13.9941690962099
+"ast","Asturian","Medium",59.25,"Latin Alphabet","Indo-European",14.3190402132859
+"mri","Maori","High",70.08,"Latin Alphabet","Austronesian",14.8132306814942
+"nld","Dutch","High",91.27,"Latin Alphabet","Indo-European",15.8130492644636
+"eus","Basque","High",82.71,"Latin Alphabet","Other",16.3731432933266
+"ell","Modern Greek (1453-)","High",86.72,"Non-Latin Alphabet","Indo-European",16.6135882376922
+"aar","Afar","Low",22.63,"Latin Alphabet","Afro-Asiatic",17.075851447373
+"deu","German","High",95.74,"Latin Alphabet","Indo-European",17.0773471308095
+"hat","Haitian","High",70.67,"Latin Alphabet","Indo-European",17.1855921855922
+"por","Portuguese","High",95.37,"Latin Alphabet","Indo-European",18.4309325914913
+"ara","Arabic","High",91.88,"Abjad (Arab/Hebr)","Afro-Asiatic",19.1334715541487
+"glg","Galician","High",78.22,"Latin Alphabet","Indo-European",19.1906307977737
+"isl","Icelandic","High",78.95,"Latin Alphabet","Indo-European",19.8642850285773
+"fin","Finnish","High",82.51,"Latin Alphabet","Uralic",20.0320512820513
+"tur","Turkish","High",91.63,"Latin Alphabet","Other",21.2888937952467
+"heb","Hebrew","High",84.39,"Abjad (Arab/Hebr)","Afro-Asiatic",21.500079824058
+"sqi","Albanian","High",69.57,"Latin Alphabet","Indo-European",21.8381671682945
+"szl","Silesian","Medium",44.78,"Latin Alphabet","Indo-European",22.5779275484415
+"jav","Javanese","High",84.98,"Abugida","Austronesian",22.6228284061792
+"est","Estonian","Medium",NA,"Latin Alphabet","Uralic",22.9214515388149
+"hye","Armenian","High",84.12,"Non-Latin Alphabet","Indo-European",23.3517483547906
+"tel","Telugu","High",87.67,"Abugida","Dravidian",24.093023255814
+"apc","Levantine Arabic","Medium",66.91,"Abjad (Arab/Hebr)","Afro-Asiatic",24.8320949117449
+"slk","Slovak","High",77.23,"Latin Alphabet","Indo-European",24.8727814322949
+"afr","Afrikaans","High",86.15,"Latin Alphabet","Indo-European",25.1000584044816
+"acw","Hijazi Arabic","Low",12.31,"Abjad (Arab/Hebr)","Afro-Asiatic",25.1689039912771
+"swe","Swedish","High",84.94,"Latin Alphabet","Indo-European",25.1994174898295
+"cym","Welsh","High",77.12,"Latin Alphabet","Indo-European",25.4231874004302
+"uig","Uighur","High",79.63,"Abjad (Arab/Hebr)","Other",25.9542959274863
+"izh","Ingrian","Low",14.91,"Latin Alphabet","Uralic",26.3399530215674
+"asm","Assamese","High",73.66,"Abugida","Indo-European",27.1010932728705
+"dsb","Lower Sorbian","Medium",35.42,"Latin Alphabet","Indo-European",27.9883381924198
+"liv","Liv","Medium",36.27,"Latin Alphabet","Uralic",28.1159420289855
+"csb","Kashubian","Medium",39.71,"Latin Alphabet","Indo-European",28.3895221925782
+"hin","Hindi","High",89.52,"Abugida","Indo-European",28.3992186276435
+"hbs","Serbo-Croatian","Low",30.44,"Latin Alphabet","Indo-European",28.4281540161949
+"fry","Western Frisian","Medium",55.76,"Latin Alphabet","Indo-European",28.779387280283
+"scn","Sicilian","Medium",57.17,"Latin Alphabet","Indo-European",30.7265256877545
+"mlt","Maltese","High",69,"Latin Alphabet","Afro-Asiatic",31.0640382855069
+"ben","Bengali","High",89.53,"Abugida","Indo-European",31.5510723837338
+"ary","Moroccan Arabic","High",67.65,"Abjad (Arab/Hebr)","Afro-Asiatic",31.5835814078162
+"gle","Irish","High",75.68,"Latin Alphabet","Indo-European",31.7638008350103
+"slv","Slovenian","High",80.09,"Latin Alphabet","Indo-European",32.4118088566425
+"vot","Votic","Low",29.47,"Latin Alphabet","Uralic",32.5888601389078
+"hsb","Upper Sorbian","Medium",44.64,"Latin Alphabet","Indo-European",32.9000389964903
+"kmr","Northern Kurdish","High",72.14,"Latin Alphabet","Indo-European",34.0082489688789
+"khm","Khmer","High",74.1,"Abugida","Other",34.7282970959896
+"urd","Urdu","High",84.66,"Abjad (Arab/Hebr)","Indo-European",35.10361414918
+"kal","Kalaallisut","Medium",46.92,"Latin Alphabet","Other",35.1160362964747
+"nob","Norwegian Bokmål","Medium",62.47,"Latin Alphabet","Indo-European",35.2085342974068
+"pus","Pushto","Medium",64.25,"Abjad (Arab/Hebr)","Indo-European",35.6060570227095
+"div","Dhivehi","Medium",43.23,"Abugida","Indo-European",35.731573677114
+"guj","Gujarati","High",77.94,"Abugida","Indo-European",35.8560979250634
+"wln","Walloon","Medium",41.9,"Latin Alphabet","Indo-European",35.8592921890267
+"nno","Norwegian Nynorsk","Medium",54.32,"Latin Alphabet","Indo-European",36.7511269043347
+"mya","Burmese","High",80.78,"Abugida","Sino-Tibetan",36.7711332453509
+"yid","Yiddish","Low",NA,"Abjad (Arab/Hebr)","Indo-European",36.7970088798878
+"nor","Norwegian","Medium",54.45,"Latin Alphabet","Indo-European",36.9881308433657
+"fao","Faroese","Medium",61.17,"Latin Alphabet","Indo-European",37.5097753589344
+"kan","Kannada","High",83.09,"Abugida","Dravidian",37.8446115288221
+"mar","Marathi","High",84.62,"Abugida","Indo-European",38.0996554465942
+"ltz","Luxembourgish","High",78.59,"Latin Alphabet","Indo-European",38.3997161085716
+"mal","Malayalam","High",86.43,"Abugida","Dravidian",40.0504330665497
+"hrx","Hunsrik","Low",31.37,"Latin Alphabet","Indo-European",40.2395353302611
+"dan","Danish","High",75.69,"Latin Alphabet","Indo-European",42.0497207503135
+"pan","Panjabi","High",82.29,"Abugida","Indo-European",46.7477315832241
+"fas","Persian","Medium",NA,"Abjad (Arab/Hebr)","Indo-European",46.9821511593664
+"sme","Northern Sami","Medium",48.73,"Latin Alphabet","Uralic",47.56948542837
+"zul","Zulu","High",83.26,"Latin Alphabet","Atlantic-Congo",47.7290223248653
+"tha","Thai","High",88.85,"Abugida","Other",47.9794163542905
+"nya","Chichewa","High",75.14,"Latin Alphabet","Atlantic-Congo",48.262773865991
+"phl","Phalura","Low",11.54,"Latin Alphabet","Indo-European",49.9235743680188
+"gla","Scottish Gaelic","High",73.94,"Latin Alphabet","Indo-European",50.5010066175188
+"mon","Mongolian","High",68.7,"Non-Latin Alphabet","Other",51.5508955875928
+"shn","Shan","Medium",51.94,"Abugida","Other",54.513418270534
+"hau","Hausa","High",82.29,"Latin Alphabet","Afro-Asiatic",54.6603071099121
+"bar","Bavarian","Medium",43.97,"Latin Alphabet","Indo-European",57.7736184100017
+"yue","Yue Chinese","High",67.34,"Logographic (Han)","Sino-Tibetan",59.087355748542
+"zha","Zhuang","Low",23.6,"Latin Alphabet","Other",59.3460111317254
+"tam","Tamil","High",87.57,"Abugida","Dravidian",59.6873654673359
+"kik","Kikuyu","Medium",62.89,"Latin Alphabet","Atlantic-Congo",61.8006765547749
+"hak","Hakka Chinese","Medium",44.89,"Logographic (Han)","Sino-Tibetan",63.2308584069658
+"wuu","Wu Chinese","Medium",45.8,"Logographic (Han)","Sino-Tibetan",64.270044484495
+"cmn","Mandarin Chinese","High",92.47,"Logographic (Han)","Sino-Tibetan",64.3749356299114
+"bod","Tibetan","Medium",66.76,"Abugida","Sino-Tibetan",65.6643141715864
+"cjy","Jinyu Chinese","Low",20.99,"Logographic (Han)","Sino-Tibetan",66.5748124710013
+"yor","Yoruba","High",87.78,"Latin Alphabet","Atlantic-Congo",66.8038973514478
+"gan","Gan Chinese","Low",19.57,"Logographic (Han)","Sino-Tibetan",67.8828983516484
+"cdo","Min Dong Chinese","Low",27.21,"Logographic (Han)","Sino-Tibetan",69.4408350358489
+"csp","Southern Ping Chinese","Low",0,"Logographic (Han)","Sino-Tibetan",70.9209572153735
+"nan","Min Nan Chinese","Low",NA,"Logographic (Han)","Sino-Tibetan",71.9298960178958
+"mnp","Min Bei Chinese","Low",6.46,"Logographic (Han)","Sino-Tibetan",72.1813979211276
+"luh","Leizhou Chinese","Low",NA,"Logographic (Han)","Sino-Tibetan",72.9037679360789
+"hsn","Xiang Chinese","Low",19.33,"Logographic (Han)","Sino-Tibetan",73.4981582847687
+"cpx","Pu-Xian Chinese","Low",20.19,"Logographic (Han)","Sino-Tibetan",77.7677832003328
+"kix","Khiamniungan Naga","Low",17.32,"Latin Alphabet","Sino-Tibetan",79.1479665815094

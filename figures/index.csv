@@ -1,0 +1,13 @@
+figure,manuscript_file,path,script,source_status,sha256
+1,image12.png,figures/task-overview.png,,archived manuscript PNG with editable SVG and PDF,ac315390d1232ade6ef82aa00db9a11e5929c296d8551a0c97b6cd98e4cf172d
+2,image1.png,figures/study-design.png,,archived manuscript PNG; editable source unavailable,b13f811932dadc12ccbc5d830702c500ba0ce9616fa3d3a8cd30aabdb479c1a5
+3,image2.png,figures/g2p-per-heatmap.png,analysis/plot_figures.R,byte-identical regeneration after moving the repeated legend note to the caption,73c18d5cace6624902cee9e7e9f0fe7b6155efd95c98ba734112ff898720885d
+4,image3.png,figures/g2p-error-by-resource-tier.png,analysis/plot_figures.R,same archived PNG bytes,d52526b95a44b78a0e69f081a7a3d085f8964e25d8167bc9048730e0f133bba1
+5,image4.png,figures/g2p-shapley-decomposition.png,analysis/plot_figures.R,same archived PNG bytes,0ca6038a1c4062d56f94fbdc483c3fa5690545a98b61ce800f372e0c5b2c3e24
+6,image5.png,figures/confidence-accuracy-coverage.png,analysis/plot_figures.R,same archived PNG bytes,7e287d019528da837276e46ab5b0d5080bfa788b7e727aaffe58157cbd73eeed
+7,image6.png,figures/confidence-reliability-by-tier.png,analysis/plot_figures.R,same archived PNG bytes,0be5eedffc854f2f0b0b128996b5a13901208c3fd9a8aef071cdc874771f4d70
+8,image7.png,figures/model-upgrade-effects.png,analysis/plot_figures.R,same archived PNG bytes,da357955364d1dc437061a8968aabe840c9674ad5add41a32eb3d2cf63318eba
+9,image8.png,figures/few-shot-effects.png,analysis/plot_figures.R,same archived PNG bytes,6bc4a269c3fd628d1282b687d316fef9631a4fce63900c64a0c409fa8a6e3e91
+10,image9.png,figures/reasoning-effort-effects.png,analysis/plot_figures.R,same archived PNG bytes,62edd06f1ea7b546f645b037277bb8528f92a6dff7dcccc4d1e00871b0773d2a
+11,image10.png,figures/reading-comprehension-by-language.png,analysis/plot_figures.R,same archived PNG bytes,433d00b12c78fc12b8df25ec126ee61f03779bef1844253b35d3fc0de9b1c7bf
+12,image11.png,figures/g2p-comprehension-coupling.png,analysis/plot_figures.R,same archived PNG bytes,faaa5798aad46012785febd6a433fe1d767789070a195eaf3e5dd0d8b66083f4

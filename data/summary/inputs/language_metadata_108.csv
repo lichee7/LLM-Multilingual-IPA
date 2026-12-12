@@ -1,0 +1,109 @@
+iso,source_iso,language_name,glottolog_family,macro_family,script_code,script_name,script_category,is_latin,is_sinitic,joshi_class,joshi_resource_tier,resource_tier_3,abaqus_score,abaqus_tier_3,wikipron_wordforms,log10_wordforms,abaqus_assignment
+aar,aar,Afar,Afro-Asiatic,Afro-Asiatic,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Low,22.63,Low,1713,3.23375736296551,ISO 同码（资源分按源表记录层级）
+acw,acw,Hijazi Arabic,Afro-Asiatic,Afro-Asiatic,arab,Arabic,Abjad (Arab/Hebr),0,0,0,Low (0-1),Low,12.31,Low,1891,3.27669152884504,ISO 同码（资源分按源表记录层级）
+afr,afr,Afrikaans,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),High,86.15,High,2076,3.31722734917642,ISO 同码（资源分按源表记录层级）
+apc,ajp,Levantine Arabic,Afro-Asiatic,Afro-Asiatic,arab,Arabic,Abjad (Arab/Hebr),0,0,1,Low (0-1),Medium,66.91,Medium,2513,3.40019248859258,测试源 ajp 对应南部变体；ABAQUS 为上位 apc
+ara,ara,Arabic,Afro-Asiatic,Afro-Asiatic,arab,Arabic,Abjad (Arab/Hebr),0,0,5,High (4-5),High,91.88,High,14272,4.15448483703205,ABAQUS 同码记录实为 Standard Arabic；标准语代理
+ary,ary,Moroccan Arabic,Afro-Asiatic,Afro-Asiatic,arab,Arabic,Abjad (Arab/Hebr),0,0,1,Low (0-1),High,67.65,High,1833,3.26316246496222,ISO 同码（资源分按源表记录层级）
+asm,asm,Assamese,Indo-European,Indo-European,beng,Bengali,Abugida,0,0,1,Low (0-1),High,73.66,High,2979,3.47407050321504,ISO 同码（资源分按源表记录层级）
+ast,ast,Asturian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,59.25,Medium,4170,3.62013605497376,ISO 同码（资源分按源表记录层级）
+bar,bar,Bavarian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,43.97,Medium,1380,3.13987908640124,ISO 同码（资源分按源表记录层级）
+bcl,bcl,Central Bikol,Austronesian,Austronesian,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,40.8,Medium,4793,3.68060742899179,ISO 同码（资源分按源表记录层级）
+ben,ben,Bengali,Indo-European,Indo-European,beng,Bengali,Abugida,0,0,3,Medium (2-3),High,89.53,High,6517,3.8140477209956,ISO 同码（资源分按源表记录层级）
+bod,bod,Tibetan,Sino-Tibetan,Sino-Tibetan,tibt,Tibetan,Abugida,0,0,1,Low (0-1),Medium,66.76,Medium,505,2.70329137811866,ISO 同码（资源分按源表记录层级）
+cdo,cdo,Min Dong Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,1,Low (0-1),Low,27.21,Low,8156,3.9114772171061,ISO 同码（资源分按源表记录层级）
+ceb,ceb,Cebuano,Austronesian,Austronesian,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),High,71.46,High,3895,3.59050746200858,ISO 同码（资源分按源表记录层级）
+cjy,cjy,Jinyu Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,0,Low (0-1),Low,20.99,Low,4359,3.63938686901768,ISO 同码（资源分按源表记录层级）
+cmn,cmn,Mandarin Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,5,High (4-5),High,92.47,High,147279,5.16814082671842,同名对应；ABAQUS 把 Mandarin Chinese 写作 zho
+cpx,cpx,Pu-Xian Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,0,Low (0-1),Low,20.19,Low,7526,3.87656421398385,ISO 同码（资源分按源表记录层级）
+csb,csb,Kashubian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,39.71,Medium,2825,3.45101845215546,ISO 同码（资源分按源表记录层级）
+csp,csp,Southern Ping Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,0,Low (0-1),Low,0,Low,1270,3.10380372095596,ISO 同码（资源分按源表记录层级）
+cym,cym,Welsh,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,2,Medium (2-3),High,77.12,High,14810,4.17055505852121,ISO 同码（资源分按源表记录层级）
+dan,dan,Danish,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),High,75.69,High,4331,3.63658818372984,ISO 同码（资源分按源表记录层级）
+deu,deu,German,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,5,High (4-5),High,95.74,High,53008,4.72434141853789,ISO 同码（资源分按源表记录层级）
+div,div,Dhivehi,Indo-European,Indo-European,thaa,Thaana,Abugida,0,0,1,Low (0-1),Medium,43.23,Medium,1530,3.1846914308176,ISO 同码（资源分按源表记录层级）
+dsb,dsb,Lower Sorbian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,35.42,Medium,2010,3.30319605742049,ISO 同码（资源分按源表记录层级）
+ell,ell,Modern Greek (1453-),Indo-European,Indo-European,grek,Greek,Non-Latin Alphabet,0,0,3,Medium (2-3),High,86.72,High,19108,4.28121523261132,ISO 同码（资源分按源表记录层级）
+eng,eng,English,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,5,High (4-5),High,99.43,High,81543,4.91138668527997,ISO 同码（资源分按源表记录层级）
+est,est,Estonian,Uralic,Uralic,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),Medium,,Medium,2773,3.44294986957786,Medium by agreement of the two member scores (36.07 and 44.50)
+eus,eus,Basque,Basque (Isolate),Other,latn,Latin,Latin Alphabet,1,0,4,High (4-5),High,82.71,High,12022,4.0799767236326,ISO 同码（资源分按源表记录层级）
+fao,fao,Faroese,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,61.17,Medium,2957,3.47085132452612,ISO 同码（资源分按源表记录层级）
+fas,fas,Persian,Indo-European,Indo-European,arab,Arabic,Abjad (Arab/Hebr),0,0,4,High (4-5),Medium,,Medium,8816,3.94527158150771,Retain specified ABAQUS three-tier label
+fin,fin,Finnish,Uralic,Uralic,latn,Latin,Latin Alphabet,1,0,4,High (4-5),High,82.51,High,168814,5.22740846048053,ISO 同码（资源分按源表记录层级）
+fra,fra,French,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,5,High (4-5),High,96.48,High,85516,4.93204737860677,ISO 同码（资源分按源表记录层级）
+fry,fry,Western Frisian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,55.76,Medium,1091,3.03782475058834,ISO 同码（资源分按源表记录层级）
+gan,gan,Gan Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,1,Low (0-1),Low,19.57,Low,3479,3.54145442874759,ISO 同码（资源分按源表记录层级）
+gla,gla,Scottish Gaelic,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),High,73.94,High,3720,3.5705429398819,ISO 同码（资源分按源表记录层级）
+gle,gle,Irish,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,2,Medium (2-3),High,75.68,High,9621,3.9832202146481,ISO 同码（资源分按源表记录层级）
+glg,glg,Galician,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),High,78.22,High,8091,3.90800220117255,ISO 同码（资源分按源表记录层级）
+guj,guj,Gujarati,Indo-European,Indo-European,gujr,Gujarati,Abugida,0,0,1,Low (0-1),High,77.94,High,4074,3.61002102466415,ISO 同码（资源分按源表记录层级）
+hak,hak,Hakka Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,1,Low (0-1),Medium,44.89,Medium,6311,3.80009818017478,ISO 同码（资源分按源表记录层级）
+hat,hat,Haitian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,2,Medium (2-3),High,70.67,High,1691,3.22814360759774,ISO 同码（资源分按源表记录层级）
+hau,hau,Hausa,Afro-Asiatic,Afro-Asiatic,latn,Latin,Latin Alphabet,1,0,2,Medium (2-3),High,82.29,High,1857,3.26881190373978,ISO 同码（资源分按源表记录层级）
+haw,haw,Hawaiian,Austronesian,Austronesian,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,64.19,Medium,2145,3.33142729652074,ISO 同码（资源分按源表记录层级）
+hbs,hbs,Serbo-Croatian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,4,High (4-5),Low,30.44,Low,26486,4.42301637471482,ISO 同码（资源分按源表记录层级）
+heb,heb,Hebrew,Afro-Asiatic,Afro-Asiatic,hebr,Hebrew,Abjad (Arab/Hebr),0,0,3,Medium (2-3),High,84.39,High,2795,3.44638181222244,ISO 同码（资源分按源表记录层级）
+hin,hin,Hindi,Indo-European,Indo-European,deva,Devanagari,Abugida,0,0,4,High (4-5),High,89.52,High,30377,4.48254488118644,ISO 同码（资源分按源表记录层级）
+hrx,hrx,Hunsrik,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,0,Low (0-1),Low,31.37,Low,2002,3.3014640731433,ISO 同码（资源分按源表记录层级）
+hsb,hsb,Upper Sorbian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,44.64,Medium,1126,3.05153839051533,ISO 同码（资源分按源表记录层级）
+hsn,hsn,Xiang Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,0,Low (0-1),Low,19.33,Low,4471,3.65040466986803,ISO 同码（资源分按源表记录层级）
+hye,hye,Armenian,Indo-European,Indo-European,armn,Armenian,Non-Latin Alphabet,0,0,1,Low (0-1),High,84.12,High,17736,4.24885568010643,ISO 同码（资源分按源表记录层级）
+ind,ind,Indonesian,Austronesian,Austronesian,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),High,91.91,High,17967,4.25447556780387,ISO 同码（资源分按源表记录层级）
+isl,isl,Icelandic,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,2,Medium (2-3),High,78.95,High,10093,4.00402027325324,ISO 同码（资源分按源表记录层级）
+ita,ita,Italian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,4,High (4-5),High,89.39,High,82280,4.91529428302269,ISO 同码（资源分按源表记录层级）
+izh,izh,Ingrian,Uralic,Uralic,latn,Latin,Latin Alphabet,1,0,0,Low (0-1),Low,14.91,Low,7886,3.8968567727372,ISO 同码（资源分按源表记录层级）
+jav,jav,Javanese,Austronesian,Austronesian,java,Javanese,Abugida,0,0,1,Low (0-1),High,84.98,High,1240,3.09342168516224,ISO 同码（资源分按源表记录层级）
+kal,kal,Kalaallisut,Eskimo-Aleut,Other,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,46.92,Medium,1581,3.19893186993221,ISO 同码（资源分按源表记录层级）
+kan,kan,Kannada,Dravidian,Dravidian,knda,Kannada,Abugida,0,0,1,Low (0-1),High,83.09,High,1705,3.23172438332852,ISO 同码（资源分按源表记录层级）
+khm,khm,Khmer,Austroasiatic,Other,khmr,Khmer,Abugida,0,0,1,Low (0-1),High,74.1,High,6626,3.82125143154594,ISO 同码（资源分按源表记录层级）
+kik,kik,Kikuyu,Atlantic-Congo,Atlantic-Congo,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,62.89,Medium,1025,3.01072386539177,ISO 同码（资源分按源表记录层级）
+kix,kix,Khiamniungan Naga,Sino-Tibetan,Sino-Tibetan,latn,Latin,Latin Alphabet,1,0,0,Low (0-1),Low,17.32,Low,4240,3.62736585659273,ISO 同码（资源分按源表记录层级）
+kmr,kmr,Northern Kurdish,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),High,72.14,High,2151,3.33264041038746,ISO 同码（资源分按源表记录层级）
+liv,liv,Liv,Uralic,Uralic,latn,Latin,Latin Alphabet,1,0,0,Low (0-1),Medium,36.27,Medium,2484,3.39515159150454,ISO 同码（资源分按源表记录层级）
+ltz,ltz,Luxembourgish,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),High,78.59,High,3893,3.59028440371816,ISO 同码（资源分按源表记录层级）
+luh,luh,Leizhou Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,0,Low (0-1),Low,,Low,1542,3.18808437371494,Retain specified ABAQUS three-tier label
+mal,mal,Malayalam,Dravidian,Dravidian,mlym,Malayalam,Abugida,0,0,1,Low (0-1),High,86.43,High,9433,3.97464983443872,ISO 同码（资源分按源表记录层级）
+mar,mar,Marathi,Indo-European,Indo-European,deva,Devanagari,Abugida,0,0,2,Medium (2-3),High,84.62,High,4268,3.63022441075243,ISO 同码（资源分按源表记录层级）
+mlt,mlt,Maltese,Afro-Asiatic,Afro-Asiatic,latn,Latin,Latin Alphabet,1,0,2,Medium (2-3),High,69,High,15837,4.19967291672062,ISO 同码（资源分按源表记录层级）
+mnp,mnp,Min Bei Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,0,Low (0-1),Low,6.46,Low,3453,3.53819657834945,ISO 同码（资源分按源表记录层级）
+mon,mon,Mongolian,Mongolic-Khitan,Other,cyrl,Cyrillic,Non-Latin Alphabet,0,0,1,Low (0-1),High,68.7,High,3528,3.54752857645978,ISO 同码（资源分按源表记录层级）
+mri,mri,Maori,Austronesian,Austronesian,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),High,70.08,High,1005,3.00216606175651,ISO 同码（资源分按源表记录层级）
+msa,msa,Malay (macrolanguage),Austronesian,Austronesian,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),Medium,,Medium,4887,3.68904233902817,Retain specified ABAQUS three-tier label
+mya,mya,Burmese,Sino-Tibetan,Sino-Tibetan,mymr,Myanmar,Abugida,0,0,1,Low (0-1),High,80.78,High,7929,3.89921841785137,ISO 同码（资源分按源表记录层级）
+nan,nan,Min Nan Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,1,Low (0-1),Low,,Low,37632,4.57555730006003,Retain specified ABAQUS three-tier label
+nld,nld,Dutch,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,4,High (4-5),High,91.27,High,45871,4.6615382079704,ISO 同码（资源分按源表记录层级）
+nno,nno,Norwegian Nynorsk,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,2,Medium (2-3),Medium,54.32,Medium,3829,3.58308536634769,ISO 同码（资源分按源表记录层级）
+nob,nob,Norwegian Bokmål,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),Medium,62.47,Medium,2726,3.43552585149865,ISO 同码（资源分按源表记录层级）
+nor,nor,Norwegian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),Medium,54.45,Medium,1093,3.0386201619497,ISO 同码（资源分按源表记录层级）
+nya,nya,Chichewa,Atlantic-Congo,Atlantic-Congo,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),High,75.14,High,1564,3.19423674872383,ISO 同码（资源分按源表记录层级）
+pan,pan,Panjabi,Indo-European,Indo-European,guru,Gurmukhi,Abugida,0,0,2,Medium (2-3),High,82.29,High,1349,3.1300119496719,ISO 同码（资源分按源表记录层级）
+phl,phl,Phalura,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,0,Low (0-1),Low,11.54,Low,2169,3.33625955201419,ISO 同码（资源分按源表记录层级）
+pol,pol,Polish,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,4,High (4-5),High,80.56,High,148992,5.17316294996174,ISO 同码（资源分按源表记录层级）
+por,por,Portuguese,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,4,High (4-5),High,95.37,High,57900,4.76267856372744,ISO 同码（资源分按源表记录层级）
+pus,pus,Pushto,Indo-European,Indo-European,arab,Arabic,Abjad (Arab/Hebr),0,0,1,Low (0-1),Medium,64.25,Medium,1076,3.03181227133037,ISO 同码（资源分按源表记录层级）
+ron,ron,Romanian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),High,82.6,High,8978,3.95317960106563,ISO 同码（资源分按源表记录层级）
+scn,scn,Sicilian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,57.17,Medium,1392,3.14363923527454,ISO 同码（资源分按源表记录层级）
+shn,shn,Shan,Kra-Dai,Other,mymr,Myanmar,Abugida,0,0,1,Low (0-1),Medium,51.94,Medium,2604,3.41564097989615,ISO 同码（资源分按源表记录层级）
+slk,slk,Slovak,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),High,77.23,High,15894,4.20123320868087,ISO 同码（资源分按源表记录层级）
+slv,slv,Slovenian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),High,80.09,High,5177,3.71407816498186,ISO 同码（资源分按源表记录层级）
+sme,sme,Northern Sami,Uralic,Uralic,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,48.73,Medium,4125,3.61542395288594,ISO 同码（资源分按源表记录层级）
+spa,spa,Spanish,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,5,High (4-5),High,98.9,High,132191,5.12120188795302,ISO 同码（资源分按源表记录层级）
+sqi,sqi,Albanian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,2,Medium (2-3),High,69.57,High,4900,3.69019608002851,ISO 同码（资源分按源表记录层级）
+swe,swe,Swedish,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,4,High (4-5),High,84.94,High,5082,3.70603466071435,ISO 同码（资源分按源表记录层级）
+szl,szl,Silesian,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,44.78,Medium,2377,3.37602918172818,ISO 同码（资源分按源表记录层级）
+tam,tam,Tamil,Dravidian,Dravidian,taml,Tamil,Abugida,0,0,3,Medium (2-3),High,87.57,High,10083,4.00358976718914,ISO 同码（资源分按源表记录层级）
+tel,tel,Telugu,Dravidian,Dravidian,telu,Telugu,Abugida,0,0,2,Medium (2-3),High,87.67,High,5100,3.70757017609794,ISO 同码（资源分按源表记录层级）
+tgk,tgk,Tajik,Indo-European,Indo-European,cyrl,Cyrillic,Non-Latin Alphabet,0,0,1,Low (0-1),High,69.58,High,3245,3.51121470113639,ISO 同码（资源分按源表记录层级）
+tgl,tgl,Tagalog,Austronesian,Austronesian,latn,Latin,Latin Alphabet,1,0,3,Medium (2-3),High,73.53,High,25861,4.41264531428316,ISO 同码（资源分按源表记录层级）
+tha,tha,Thai,Kra-Dai,Other,thai,Thai,Abugida,0,0,3,Medium (2-3),High,88.85,High,17220,4.23603314711764,ISO 同码（资源分按源表记录层级）
+tur,tur,Turkish,Turkic,Other,latn,Latin,Latin Alphabet,1,0,4,High (4-5),High,91.63,High,11581,4.06374606161344,ISO 同码（资源分按源表记录层级）
+uig,uig,Uighur,Turkic,Other,arab,Arabic,Abjad (Arab/Hebr),0,0,1,Low (0-1),High,79.63,High,2645,3.4224256763712,ISO 同码（资源分按源表记录层级）
+urd,urd,Urdu,Indo-European,Indo-European,arab,Arabic,Abjad (Arab/Hebr),0,0,3,Medium (2-3),High,84.66,High,6295,3.79899573444388,ISO 同码（资源分按源表记录层级）
+vot,vot,Votic,Uralic,Uralic,latn,Latin,Latin Alphabet,1,0,0,Low (0-1),Low,29.47,Low,2832,3.45209324901773,ISO 同码（资源分按源表记录层级）
+wln,wln,Walloon,Indo-European,Indo-European,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Medium,41.9,Medium,2352,3.3714373174041,ISO 同码（资源分按源表记录层级）
+wuu,wuu,Wu Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,1,Low (0-1),Medium,45.8,Medium,12546,4.09850528320132,ISO 同码（资源分按源表记录层级）
+yid,yid,Yiddish,Indo-European,Indo-European,hebr,Hebrew,Abjad (Arab/Hebr),0,0,1,Low (0-1),Low,,Low,3817,3.5817221599491,Retain specified ABAQUS three-tier label
+yor,yor,Yoruba,Atlantic-Congo,Atlantic-Congo,latn,Latin,Latin Alphabet,1,0,2,Medium (2-3),High,87.78,High,4088,3.61151088712666,ISO 同码（资源分按源表记录层级）
+yue,yue,Yue Chinese,Sino-Tibetan,Sino-Tibetan,hani,Han,Logographic (Han),0,1,1,Low (0-1),High,67.34,High,106227,5.0262349165635,ISO 同码（资源分按源表记录层级）
+zha,zha,Zhuang,Kra-Dai,Other,latn,Latin,Latin Alphabet,1,0,1,Low (0-1),Low,23.6,Low,1682,3.22582599146189,ISO 同码（资源分按源表记录层级）
+zul,zul,Zulu,Atlantic-Congo,Atlantic-Congo,latn,Latin,Latin Alphabet,1,0,2,Medium (2-3),High,83.26,High,1754,3.24402958903002,ISO 同码（资源分按源表记录层级）
