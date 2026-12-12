@@ -30,7 +30,9 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('dataset',type=Path);ap.add_argument('--output',type=Path,default=Path('reproduced_metrics'))
     args=ap.parse_args();args.output.mkdir(parents=True,exist_ok=True)
-    with (args.dataset/'manifest.csv').open(encoding='utf-8-sig') as f: manifest=list(csv.DictReader(f))
+    index=args.dataset/'metadata/manifest_full.csv'
+    if not index.exists(): index=args.dataset/'manifest.csv'
+    with index.open(encoding='utf-8-sig') as f: manifest=list(csv.DictReader(f))
     langs=[];runs=[]
     for entry in manifest:
         if entry['role']!='paper_primary' or not entry['score_path']:continue

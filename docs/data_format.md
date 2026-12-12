@@ -1,6 +1,12 @@
 # Data dictionary
 
-## Authoritative experiment index: manifest.csv
+## Compact navigation index: manifest.csv
+
+The root index has 12 columns. `entry_id` joins the full record; `collection`, `task` and `model` identify the experiment group; `condition` combines dataset, shot, reasoning, input and recorded run; `target_rows`, `score_rows` and `response_rows` retain the three different counts; `status` retains availability state; and `score_path`, `response_path`, `config_path` locate the principal files in the downloaded layout.
+
+## Complete experiment metadata: metadata/manifest_full.csv
+
+The fields below describe the complete machine-readable record, not additional columns in the compact index. The original manifest is preserved separately in `metadata/provenance/manifest_v1.0.0.csv`.
 
 | Fields | Meaning |
 |---|---|
@@ -17,7 +23,7 @@
 | `score_sha256`, `response_sha256` | SHA-256 of the distributed public file bytes. |
 | `notes`, `overlap_note`, `config_status`, `verification`, `public_transform` | Provenance qualifications, overlap warnings and public-copy transformations. |
 
-`files_manifest.csv` enumerates every actual public bundle file (except itself and its checksum-list file). Relationships distinguish shared sources, original/merged versions and subsets. Pending rows are intentional placeholders, not empty fabricated result files.
+`metadata/provenance/files_v1.0.0.csv` enumerates the original public bundle files, with their unchanged byte hashes. `metadata/path_map.csv` translates their paths; the organized download also has its own `SHA256SUMS.txt`. File references are translated where a corresponding public file is available. References to complete directories or unrecovered sources, and paths embedded in the original configuration bytes, may retain archival spelling; consult the path map. Relationships distinguish shared sources, original/merged versions and subsets. Pending rows are intentional placeholders, not empty fabricated result files.
 
 ## G2P score CSVs
 

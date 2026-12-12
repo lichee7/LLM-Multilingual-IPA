@@ -1,6 +1,6 @@
 # Usage notes for v1.0.0
 
-* CharsiuG2P covers 21,579 of the 21,600 R200 targets; 15 `cmn` and six `nya` targets were not found in the acquired native output source. No outputs or scores were fabricated for them. The same full native source is also archived as a shared source in the exploratory partition.
+* CharsiuG2P covers 21,579 of the 21,600 R200 targets; 15 `cmn` and six `nya` targets were not found in the acquired native output source. No outputs or scores were fabricated for them. The same full native source is indexed under `data/shared/` in the organized layout (the original manifest's exploratory partition spelling is preserved in provenance).
 * Two independent GLM IPA-QA high source archives (the initial 6,000-item batch and a 17-item rerun batch) are pending. The merged final 6,000-item result is available. Pending versions are not 6,017 additional independent evaluation items.
 * Scores, complete API objects, reply-text-only records, native outputs and event-only records are distinct archival levels. Consult the manifest counts. `full_api` can include null content, reasoning only, invalid JSON or a length finish reason.
 * A `stop` finish reason does not prove that a final answer exists. Conversely, `invalid_json` does not prove refusal. Inspect final content separately from reasoning and check parsing rules.
