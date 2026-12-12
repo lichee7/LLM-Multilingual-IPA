@@ -1,0 +1,15 @@
+{
+  "active_final_entries": 88,
+  "paper_entries_unchanged": 41,
+  "selected_source_files": 406,
+  "selected_source_members_found": 406,
+  "real_files_materialized_and_hash_verified": 83,
+  "zip_and_directory_results_identical": true,
+  "primary_run_and_language_metrics_identical": true,
+  "stage_directories_absent": true,
+  "unsafe_paths_and_overwrite_rejected": true,
+  "markdown_links": "passed",
+  "python_compilation": "passed",
+  "selected_uncompressed_bytes": 2273101642,
+  "offline_download_cli_with_verified_release_assets": "passed"
+}

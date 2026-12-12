@@ -9,7 +9,6 @@ Experimental data for **Cross-lingual Equity in the Phonological Competence of L
 | Paper G2P / 论文转写实验 | [data/paper/g2p](data/paper/g2p) |
 | Paper IPA-QA / 论文阅读理解实验 | [data/paper/ipa-qa](data/paper/ipa-qa) |
 | Additional experiments / 补充探索 | [data/exploratory](data/exploratory) |
-| Historical conditions / 历史条件 | [data/history](data/history) |
 | Shared source data / 共享来源 | [data/shared](data/shared) |
 | All conditions / 精简总索引 | [manifest.csv](manifest.csv) |
 | Summary data / 汇总数据 | [data/summary](data/summary) |
@@ -25,7 +24,7 @@ python3 scripts/download.py --output downloads
 python3 scripts/summarize.py downloads/dataset --output reproduced_metrics
 ```
 
-The downloader verifies the fixed [v1.0.0 Release](https://github.com/lichee7/LLM-Multilingual-IPA/releases/tag/v1.0.0), extracts its independent ZIP parts and creates the organized layout below. The original extracted release remains under `downloads/archive-v1.0.0/`. GitHub's automatic Source code ZIP includes figures, analysis code and summary data. Large per-item score/response archives are distributed through the Release assets.
+The downloader verifies the fixed [v1.0.0 Release](https://github.com/lichee7/LLM-Multilingual-IPA/releases/tag/v1.0.0) and writes only the selected final datasets to `downloads/dataset/`. It reads the ZIP parts directly; initial results, intermediate batches and superseded versions are not extracted. GitHub's automatic Source code ZIP includes figures, analysis code and summary data. Large per-item score/response archives are distributed through the Release assets.
 
 ## Layout
 
@@ -38,7 +37,6 @@ data/                     experiment indexes and included summary data
   paper/g2p/              paper transcription conditions
   paper/ipa-qa/           paper comprehension conditions
   exploratory/            additional experiments
-  history/                historical conditions and batch availability
   shared/                 shared full-vocabulary sources
   summary/                analysis inputs, statistics and aggregate metrics
 figures/                  manuscript figures with a figure-to-source index
@@ -60,7 +58,7 @@ See [analysis instructions](analysis) for statistical recomputation and source-d
 
 ## Scope
 
-The paper-primary collection contains 28 LLM G2P conditions (108 languages; 604,800 scored records), 12 IPA-QA input conditions (six models × orthography/IPA; 72,000 scored records), and one CharsiuG2P baseline. The specialist baseline is evaluated across the same 108 languages. Additional experiments are separate from the current manuscript's primary conditions.
+The paper-primary collection contains 28 LLM G2P conditions (108 languages; 604,800 scored records), 12 IPA-QA input conditions (six models × orthography/IPA; 72,000 scored records), and one CharsiuG2P baseline. The specialist baseline is evaluated across the same 108 languages. The final-only index contains 88 entries: 41 paper entries, 46 exploratory entries and one shared baseline source. Different experimental settings remain separate; intermediate runs are not counted as experiments.
 
 The compact index lists target, score and response counts separately and retains availability status. Detailed field definitions and version relationships are grouped in [data format](docs/data_format.md), [data notes](docs/data_notes.md) and [provenance](metadata/provenance); these are needed when selecting independent experiments or reproducing analyses.
 
@@ -71,4 +69,3 @@ The compact index lists target, score and response counts separately and retains
 * [Complete machine-readable manifest](metadata/manifest_full.csv) · [Old-to-new paths](metadata/path_map.csv)
 
 Public data redact private endpoints, credential fields and internal path prefixes while preserving model answers and experimental prompts. Existing v1.0.0 asset checksums and the original provenance records are retained. This reorganization does not establish previously unobserved model settings or change scores.
-

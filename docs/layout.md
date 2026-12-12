@@ -15,9 +15,9 @@ Downloaded experiment files follow:
         responses.jsonl.gz
         config.json
 
-Collections are `paper`, `exploratory`, `history` and `shared`. Conditions spell out the shot count, requested reasoning effort, input representation and recorded run identifier. `mixed`, `unknown` and `unspecified` retain their literal meanings; they are not inferred settings. Numeric dates, model versions and dataset sizes remain meaningful identifiers. Arbitrary ordering prefixes such as `01_` are removed from resource directories.
+Collections are `paper`, `exploratory` and `shared`. Conditions spell out the shot count, requested reasoning effort, input representation and any distinct prompt strategy. `mixed`, `unknown` and `unspecified` retain their literal meanings; they are not inferred settings. Numeric dates, model versions and dataset sizes remain meaningful identifiers. Arbitrary ordering prefixes such as `01_` are removed from resource directories.
 
-The root `manifest.csv` has 12 columns: identity, collection, task, model, condition, target/score/response counts, availability status and the three principal file paths. Its condition field combines dataset, shot, reasoning, input and run. The complete machine-readable fields are in `metadata/manifest_full.csv`.
+The root `manifest.csv` has 12 columns: identity, collection, task, model, condition, target/score/response counts, availability status and the three principal file paths. Its condition field combines dataset, shot, reasoning, input and prompt variant. The complete machine-readable fields are in `metadata/manifest_full.csv`.
 
 ## Descriptive resource names
 
@@ -38,8 +38,12 @@ The root `manifest.csv` has 12 columns: identity, collection, task, model, condi
 
 Score, response and entry-configuration files are grouped by model and explicit condition under `data/`; supporting resources use the descriptive names above under `resources/`. Stable entry IDs remain available for joining metadata and do not serve as unexplained directory order numbers.
 
-`metadata/path_map.csv` maps all 471 original public file paths to the new layout. Raw score, response and configuration bytes are preserved. Embedded paths in original configuration files and historical scripts retain their archival spelling; resolve them with this mapping. The historical analysis environment is not newly reconstructed by the directory change.
+`metadata/path_map.csv` maps the selected final files from the original Release to the current layout. `metadata/final_selection.json` records which superseded entries are represented by each final result. Raw score, response and configuration bytes are preserved. Embedded paths in original configuration files and historical scripts retain their archival spelling; resolve them with this mapping. The historical analysis environment is not newly reconstructed by the directory change.
 
 ## Paper artifacts
 
 `data/summary/inputs/` contains derived inputs, `data/summary/statistics/` contains statistical tables, and `data/summary/metrics/` contains the public score aggregates formerly under `results/`. Executable programs are under `analysis/`, and the 12 exact manuscript images are under `figures/`. Figure numbers are recorded in `figures/index.csv`; names describe content.
+
+## Final-only delivery
+
+Every active entry represents the final available result for that experimental condition. Stage labels are absent from result directories. `run` is uniformly `final`; `variant` distinguishes genuine prompt/decoding designs. The downloader reads selected members directly from the source ZIPs and does not create an extracted intermediate archive. Original source inventories under `metadata/provenance/` are audit metadata, not additional datasets.
