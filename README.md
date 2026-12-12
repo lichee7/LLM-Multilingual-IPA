@@ -72,6 +72,3 @@ The compact index lists target, score and response counts separately and retains
 
 Public data redact private endpoints, credential fields and internal path prefixes while preserving model answers and experimental prompts. Existing v1.0.0 asset checksums and the original provenance records are retained. This reorganization does not establish previously unobserved model settings or change scores.
 
-## Citation
-
-Cite the [v1.0.0 dataset release](https://github.com/lichee7/LLM-Multilingual-IPA/releases/tag/v1.0.0), dated 2026-12-12, and the underlying datasets in [Data sources](docs/data_sources.md). `CITATION.cff` identifies the repository maintainer and does not declare the manuscript's final author list. No publication or archival DOI has been assigned.
