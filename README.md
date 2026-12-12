@@ -1,6 +1,6 @@
 # LLM Multilingual IPA
 
-Public experimental data for **Cross-lingual Equity in the Phonological Competence of Large Language Models** (manuscript in preparation).
+Public experimental data for **Cross-lingual Equity in the Phonological Competence of Large Language Models**.
 
 Two tasks are released: word-level grapheme-to-phoneme transcription (**G2P**) and paired orthographic/IPA reading comprehension (**IPA-QA**). The archive distinguishes paper experiments from preliminary experiments and supplementary explorations that are **not reported in the current manuscript**.
 
