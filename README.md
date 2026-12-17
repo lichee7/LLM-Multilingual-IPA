@@ -6,14 +6,14 @@ Experimental data for **Cross-lingual Equity in the Phonological Competence of L
 
 | Content | Entry point |
 |---|---|
-| Paper G2P / 论文转写实验 | [data/paper/g2p](data/paper/g2p) |
-| Paper IPA-QA / 论文阅读理解实验 | [data/paper/ipa-qa](data/paper/ipa-qa) |
-| Additional experiments / 补充探索 | [data/exploratory](data/exploratory) |
-| Shared source data / 共享来源 | [data/shared](data/shared) |
-| All conditions / 精简总索引 | [manifest.csv](manifest.csv) |
-| Summary data / 汇总数据 | [data/summary](data/summary) |
-| Manuscript figures / 论文用图 | [figures](figures) |
-| Analysis and plotting / 分析与绘图代码 | [analysis](analysis) |
+| Paper G2P  | [data/paper/g2p](data/paper/g2p) |
+| Paper IPA-QA  | [data/paper/ipa-qa](data/paper/ipa-qa) |
+| Additional experiments  | [data/exploratory](data/exploratory) |
+| Shared source data  | [data/shared](data/shared) |
+| All conditions  | [manifest.csv](manifest.csv) |
+| Summary data  | [data/summary](data/summary) |
+| Manuscript figures  | [figures](figures) |
+| Analysis and plotting  | [analysis](analysis) |
 
 ## Download and reproduce
 
